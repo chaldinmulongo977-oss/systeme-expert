@@ -1,0 +1,23 @@
+OK    1 Sans incident -> ['aucune_exposition_identifiee']
+OK    2 Préservatif rompu -> ['exposition_potentielle']
+OK    3 Non protégé récent -> ['exposition_potentielle', 'orientation_rapide']
+OK    4 Retard des règles -> ['aucune_exposition_identifiee', 'test_recommande']
+OK    5 Test positif -> ['aucune_exposition_identifiee', 'consultation_medicale']
+OK    6 Infos insuffisantes -> ['evaluation_complementaire']
+OK    7 Test négatif trop tôt -> ['aucune_exposition_identifiee', 'renouveler_test']
+
+Chaînage arrière : True
+Orientation rapide vers un professionnel de santé ou un pharmacien  [VRAI]
+  via R4 (satisfaite)
+        Situation d'exposition potentielle  [VRAI]
+          via R1 (satisfaite)
+                Rapport non protégé signalé  [VRAI]
+          via R3 (non satisfaite)
+                Incident contraceptif identifié  [FAUX]
+                  via R2 (non satisfaite)
+                        Préservatif déchiré ou glissé  [FAUX]
+                  via R2b (non satisfaite)
+                        Oubli de contraception  [FAUX]
+        Rapport datant de moins de 5 jours  [VRAI]
+
+7/7 scénarios réussis
