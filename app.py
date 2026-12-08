@@ -63,6 +63,11 @@ html,body,.stApp,.stMarkdown,p,h1,h2,h3,h4,label,button,input,textarea,li,td,th{
 h1,h2,h3{font-weight:700 !important;letter-spacing:-.01em}
 #MainMenu,footer,header{visibility:hidden}
 html,body,.stApp,[data-testid="stAppViewContainer"],[data-testid="stMain"],[data-testid="stMainBlockContainer"]{background:#FFFFFF !important;color:#1B1F3B}
+[data-testid="stMain"] :is(p,label,li,span,td,th,h1,h2,h3,h4,small,div[data-testid="stCaptionContainer"]){color:#000 !important}
+[data-testid="stMain"] .hero :is(h1,p){color:#fff !important}
+[data-testid="stMain"] .photo,[data-testid="stMain"] .photo *{color:#fff !important}
+[data-testid="stMain"] .rid{color:#fff !important}
+div[data-testid="stFormSubmitButton"] button *{color:#fff !important}
 .block-container{max-width:1250px;padding-top:1.5rem}
 section[data-testid="stSidebar"]{background:#1E1B4B}
 section[data-testid="stSidebar"] *{color:#E0E7FF !important}
