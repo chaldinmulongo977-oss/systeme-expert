@@ -62,6 +62,7 @@ __FONTFACE__
 html,body,.stApp,.stMarkdown,p,h1,h2,h3,h4,label,button,input,textarea,li,td,th{font-family:'Poppins',system-ui,sans-serif !important}
 h1,h2,h3{font-weight:700 !important;letter-spacing:-.01em}
 #MainMenu,footer,header{visibility:hidden}
+html,body,.stApp,[data-testid="stAppViewContainer"],[data-testid="stMain"],[data-testid="stMainBlockContainer"]{background:#FFFFFF !important;color:#1B1F3B}
 .block-container{max-width:1250px;padding-top:1.5rem}
 section[data-testid="stSidebar"]{background:#1E1B4B}
 section[data-testid="stSidebar"] *{color:#E0E7FF !important}
